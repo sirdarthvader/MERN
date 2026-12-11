@@ -27,7 +27,7 @@
     "moment": "^2.22.2",
     "mongodb": "^3.1.13",
     "mongoose": "^5.7.5",
-    "nodemon": "^1.17.5",
+    "nodemon": "^3.1.14",
     "passport": "^0.4.0",
     "passport-jwt": "^4.0.0",
     "react-moment": "^0.8.3",
@@ -35,6 +35,6 @@
     "express-rate-limit": "^5.2.6"
   },
   "devDependencies": {
-    "nodemon": "^1.17.3"
+    "nodemon": "^3.1.14"
   }
 }
